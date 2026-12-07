@@ -13,11 +13,11 @@ English | [简体中文](./README_CN.md)
 ---
 
 > [!NOTE]
-> **Latest issue:** TE 2026-11-28: When Capability Outruns Its Guardrails — [English](https://blog.evanzhou.org/en/posts/te-2026-11-28) | [中文](https://blog.evanzhou.org/zh/posts/te-2026-11-28)
+> **Latest issue:** TE 2026-12-05: What Makes Capacity Hard to Replace — [English](https://blog.evanzhou.org/en/posts/te-2026-12-05) | [中文](https://blog.evanzhou.org/zh/posts/te-2026-12-05)
 >
-> From an AI-assisted proof of the Riemann hypothesis and Jensen Huang's return to Nvidia to American permitting reform, Britain's benefits bill and the Gulf's frozen conflict, this issue asks what happens when breakthroughs and improvisations move faster than the rules meant to verify, finance or restrain them. It ends with 10 useful English expressions.
+> From Chinese factory networks and Europe's mobile founders to Spain's housing shortage, graduate hiring and Warren Buffett's legacy, this issue examines the institutions that make productive capacity hard to build and harder to replace. It closes with 10 useful English expressions.
 >
-> **Last updated:** November 30, 2026
+> **Last updated:** December 7, 2026
 
 ---
 
