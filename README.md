@@ -79,6 +79,7 @@ Every review is published on the blog in both languages. This table is the index
 
 | No. | Edition | Review | 中文 |
 | ---: | --- | --- | --- |
+| 22 | December 5 | [What Makes Capacity Hard to Replace](https://blog.evanzhou.org/en/posts/te-2026-12-05) | [中文版](https://blog.evanzhou.org/zh/posts/te-2026-12-05) |
 | 21 | November 28 | [When Capability Outruns Its Guardrails](https://blog.evanzhou.org/en/posts/te-2026-11-28) | [中文版](https://blog.evanzhou.org/zh/posts/te-2026-11-28) |
 | 20 | November 21 | [The Cost of Governing in the Dark](https://blog.evanzhou.org/en/posts/te-2026-11-21) | [中文版](https://blog.evanzhou.org/zh/posts/te-2026-11-21) |
 | 19 | November 14 | [Useful Progress, Uncertain Returns](https://blog.evanzhou.org/en/posts/te-2026-11-14) | [中文版](https://blog.evanzhou.org/zh/posts/te-2026-11-14) |
