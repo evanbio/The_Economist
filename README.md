@@ -13,11 +13,11 @@ English | [简体中文](./README_CN.md)
 ---
 
 > [!NOTE]
-> **Latest issue:** TE 2026-12-12: Who Gets to Put Things Right? — [English](https://blog.evanzhou.org/en/posts/te-2026-12-12) | [中文](https://blog.evanzhou.org/zh/posts/te-2026-12-12)
+> **Latest issue:** TE 2026-12-19: Where Scarcity Goes Next — [English](https://blog.evanzhou.org/en/posts/te-2026-12-19) | [中文](https://blog.evanzhou.org/zh/posts/te-2026-12-19)
 >
-> From Westminster's repair bill and Russia's wartime economy to Chinese courts, Lagos minibuses and Letterboxd, this issue asks who can spot a failure, who is allowed to challenge it and who pays to fix it. It closes with 10 useful English expressions.
+> From AI-made dramas in Hengdian and Disney's queues to index funds, Haiti and a possible world without work, this Christmas issue traces how greater abundance changes what people struggle to obtain. It closes with 10 useful English expressions.
 >
-> **Last updated:** December 14, 2026
+> **Last updated:** December 21, 2026
 
 ---
 
